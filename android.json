@@ -43,6 +43,7 @@
       "SN", "LK", "TZ", "TN", "UG", "UA", "UY", "VE", "YE", "ZM",
       "ZW", "UZ", "JO", "ES", "IT", "PT", "CH"
     ],
+     "only_download":"only_download",
     "interstitial_player_back":3,
     "interstitial_download_mp3":1,
      "interstitial_yt_download":1,
