@@ -55,7 +55,7 @@
     "splash_time":12000,
     "load_applovin_max_after_admob_init":true,
      "useAppOpenFallbackDefault":false,
-      "youtube_player_client":"default,android",
+      "youtube_player_client":"default,ios_producer,tv_downgraded",
      "show_download_button_on_list":false
     
   },
@@ -86,7 +86,7 @@
     "useAppOpenFallbackDefault":false,
     "show_mrec":true,
     "show_banner_instead_of_mrec":false,
-    "youtube_player_client":"default,android"
+    "youtube_player_client":"default,ios_producer,tv_downgraded"
     
     
  
