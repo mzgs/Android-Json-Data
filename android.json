@@ -17,11 +17,12 @@
     "player_boost_interstitial_cycle":2
   },
 
-  "com.mzgs.cleaner.cleanup.phone.storage.clean":{
-    "interstitial_tab_change":3,
-    "interstitial_tool_open":1,
-    "clean_tool_daily_limit":30,
-    "splash_time":12000
+  "com.mzgs.cleaner.cleanup.phone.storage.clean": {
+    "splash_time": 4500,
+    "interstitial_tool_open": 2,
+    "interstitial_cycle_home": 2,
+    "interstitial_tab_change": 4,
+    "clean_tool_daily_limit": 5
   },
 
   "com.ismail.mp3.music.download.downloader":{
