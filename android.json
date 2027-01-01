@@ -12,10 +12,13 @@
   },
   
   
-  "com.soundcontroller.loudspeaker.volume.manager.booster.android":{
-    "open_media_interstitial_cycle":1,
-    "player_boost_interstitial_cycle":2
-  },
+"com.soundcontroller.loudspeaker.volume.manager.booster.android": {
+  "splash_time": 4500,
+  "open_media_interstitial_cycle": 1,
+  "player_boost_interstitial_cycle": 2,
+  "tab_change_interstitial_cycle": 3,
+  "preset_apply_interstitial_cycle": 3
+},
 
   "com.mzgs.cleaner.cleanup.phone.storage.clean": {
     "splash_time": 4500,
