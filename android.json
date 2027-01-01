@@ -22,7 +22,7 @@
     "interstitial_tool_open": 2,
     "interstitial_cycle_home": 2,
     "interstitial_tab_change": 4,
-    "clean_tool_daily_limit": 5
+    "clean_tool_daily_limit": 10
   },
 
   "com.ismail.mp3.music.download.downloader":{
