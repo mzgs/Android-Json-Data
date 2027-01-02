@@ -1,15 +1,14 @@
 {
 
 
-   "com.mentapp.videoeditor":{
-    
-  "interstitial_cycle_editor_open": 2,
+"com.mentapp.videoeditor": {
+  "startup_paywall_cycle": 0,
+  "interstitial_cycle_editor_open": 1,
   "interstitial_cycle_editor_close": 1,
   "interstitial_cycle_export_start": 1,
   "interstitial_cycle_video_exported": 1,
   "interstitial_cycle_export_done": 1
-  
-  },
+},
   
   
 "com.soundcontroller.loudspeaker.volume.manager.booster.android": {
